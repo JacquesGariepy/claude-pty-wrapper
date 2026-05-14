@@ -3,3 +3,6 @@ package-lock.json
 claude-debug.txt
 claude-debug.screen.txt
 .out-of-code-insights/
+.jackaiagent/
+data/
+skills/
