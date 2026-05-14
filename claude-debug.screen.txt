@@ -1,0 +1,40 @@
+
+╭─── Claude Code v2.1.141 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                    │ Tips for getting started                                                            │
+│                Welcome back Jacques!               │ Run /init to create a CLAUDE.md file with instructions for Claude                   │
+│                                                    │ ─────────────────────────────────────────────────────────────────────────────────── │
+│                       ▐▛███▜▌                      │ What's new                                                                          │
+│                      ▝▜█████▛▘                     │ Added `terminalSequence` field to hook JSON output so hooks can emit desktop notif… │
+│                        ▘▘ ▝▝                       │ Added `CLAUDE_CODE_PLUGIN_PREFER_HTTPS` to clone GitHub plugin sources over HTTPS … │
+│     Opus 4.7 (1M context) · Claude Max ·           │ Added `ANTHROPIC_WORKSPACE_ID` environment variable for workload identity federati… │
+│     jacques.gariepy@outlook.com's Organization     │ /release-notes for more                                                             │
+│               E:\sources\wrapper-ai                │                                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+❯ Hello                                                                                                                                     
+
+● Bonjour Jacques! Comment puis-je t'aider aujourd'hui?
+
+✻ Cooked for 2s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          ◉ xhigh · /effort
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯  
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ? for shortcuts
